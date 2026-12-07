@@ -6,8 +6,8 @@
 
 **Unofficial standalone Windows desktop build of the open-source OpenCut video editor, packaged with Tauri and Edge WebView2.**
 
-[![Download Latest Release](https://shields.io)](../../releases/latest)
-[![License: MIT](https://shields.io)](LICENSE)
+**[⬇️ Download Windows Installer](../../releases/latest)**
+**[📄 MIT License](LICENSE)**
 
 </div>
 
